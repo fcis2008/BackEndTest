@@ -1,0 +1,10 @@
+﻿namespace BackEndTest.Models
+{
+    public enum SeniorityLevel
+    {
+        Junior,
+        MidLevel,
+        Senior,
+        TeamLead
+    }
+}

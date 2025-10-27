@@ -1,0 +1,6 @@
+@BackEndTest_HostAddress = http://localhost:5041
+
+GET {{BackEndTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
